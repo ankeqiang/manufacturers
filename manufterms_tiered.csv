@@ -1,0 +1,71 @@
+Term,Code,Field,Tier,Tier_note
+工廠,IND,Industrial establishments,A,
+製造廠,IND,Industrial establishments,A,
+機器廠,IND,Industrial establishments,A,
+工場,IND,Industrial establishments,A,
+製造局,IND,Industrial establishments,A,
+作坊,WKS,Workshops and production,A,
+工坊,WKS,Workshops and production,A,
+工房,WKS,Workshops and production,B,Also workers' housing and non-industrial work rooms
+製造業,WKS,Workshops and production,B,Abstract; mostly editorials
+手工業,WKS,Workshops and production,B,Abstract; mostly editorials
+紗廠,SEC,Sector-specific establishments,A,
+布廠,SEC,Sector-specific establishments,A,
+絲廠,SEC,Sector-specific establishments,A,
+船廠,SEC,Sector-specific establishments,A,
+麵粉廠,SEC,Sector-specific establishments,A,
+火柴廠,SEC,Sector-specific establishments,A,
+造紙廠,SEC,Sector-specific establishments,A,
+機器製造,EAR,Earlier manufacturing terminology,A,
+機器織布,EAR,Earlier manufacturing terminology,A,
+機器繅絲,EAR,Earlier manufacturing terminology,A,
+機器局,EAR,Earlier manufacturing terminology,A,
+廠主,PRO,Proprietors and entrepreneurs,A,
+廠東,PRO,Proprietors and entrepreneurs,A,
+廠家,PRO,Proprietors and entrepreneurs,A,
+業主,PRO,Proprietors and entrepreneurs,B,Property owner in real-estate notices; also matches inside 營業主任
+出資人,PRO,Proprietors and entrepreneurs,B,"Any enterprise, not only industry"
+商人,COM,Commercial actors,B,Generic commerce; too broad to search
+商賈,COM,Commercial actors,B,Generic commerce; too broad to search
+商董,COM,Commercial actors,B,Commerce in general
+紳商,COM,Commercial actors,B,Gentry-merchants; mostly trade and politics
+買辦,COM,Commercial actors,B,Compradors; mostly trade and foreign firms
+股東,INV,Investors,B,Shareholders of any company
+股商,INV,Investors,B,Any company
+投資,INV,Investors,B,Any investment
+合股,INV,Investors,B,Any partnership
+集股,INV,Investors,B,Any company
+招股,INV,Investors,B,Share offerings of any company; often names founders
+集資,INV,Investors,B,Any fund-raising
+經理,MGT,Management,B,Manager of any business; probably the largest source of noise
+總辦,MGT,Management,B,Head of any Qing bureau
+會辦,MGT,Management,C,Matches inside 本會辦理 etc.; mostly false hits
+協辦,MGT,Management,C,Matches 協辦大學士 (senior Qing title)
+廠長,MGT,Management,A,
+董事長,MGT,Management,B,Chair of any company or association
+工程師,TEC,Technical personnel,B,"Also railways, public works, government"
+技師,TEC,Technical personnel,B,"Also railways, public works, government"
+技正,TEC,Technical personnel,B,Government technical rank
+工頭,TEC,Technical personnel,B,Also construction and dockwork
+監工,TEC,Technical personnel,B,Also construction and public works
+匠人,TEC,Technical personnel,B,Generic craftsman
+創辦,EST,Establishment and expansion,B,"Also schools, hospitals, newspapers, charities"
+開辦,EST,Establishment and expansion,B,"Also schools, hospitals, newspapers, charities"
+創設,EST,Establishment and expansion,B,"Also schools, hospitals, newspapers, charities"
+興辦,EST,Establishment and expansion,B,"Also schools, hospitals, newspapers, charities"
+設廠,EST,Establishment and expansion,A,
+建廠,EST,Establishment and expansion,A,
+頂讓,ACQ,Acquisition and succession,B,Common in shop-transfer advertisements
+接辦,ACQ,Acquisition and succession,B,Taking over any enterprise or office
+收購,ACQ,Acquisition and succession,C,Mostly buying goods
+承繼,ACQ,Acquisition and succession,C,Mostly inheritance and adoption notices
+實業家,IDN,Industrial identity,A,
+工業家,IDN,Industrial identity,A,
+實業界,IDN,Industrial identity,A,
+工業界,IDN,Industrial identity,A,
+工商界,IDN,Industrial identity,B,Abstract; mostly editorials
+工業會,ORG,Institutional organization,A,Also matches inside 工業會議 (industrial conference); check hits
+實業協會,ORG,Institutional organization,A,
+同業公會,ORG,Institutional organization,B,Guilds of both trade and industry
+商會,ORG,Institutional organization,C,"Very frequent; chambers of commerce, not industry"
+商業公會,ORG,Institutional organization,C,Commercial by definition

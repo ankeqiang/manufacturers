@@ -1,6 +1,16 @@
-.DS_Store
+# Large data and intermediate files: kept locally, not on GitHub
+output/
+checkpoints/
+*.rds
+*.RData
 .Rhistory
-.RData
 .Rproj.user/
-__pycache__/
-/work/
+run_log.txt
+
+# CSV files: only the term list and the summary results are tracked
+*.csv
+!manufterms*.csv
+!results/summary/*.csv
+
+# macOS
+.DS_Store
